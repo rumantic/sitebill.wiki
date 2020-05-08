@@ -26,11 +26,10 @@
 <br />
 <pre>
 <nowiki>
-                        <ul class="menu nav">
-                            {section name=i loop=$for_user_menu}
-                                <li><a href="{$for_user_menu[i].url}">{$for_user_menu[i].name}</a></li>
-                            {/section}
-                        </ul>
-
+<ul class="menu nav">
+  {section name=i loop=$for_user_menu}
+    <li><a href="{$for_user_menu[i].url}">{$for_user_menu[i].name}</a></li>
+  {/section}
+</ul>
 </nowiki>
 </pre>
